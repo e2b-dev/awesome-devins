@@ -48,6 +48,24 @@ Feel free to reach out to us at [hello@e2b.](mailto:hello@e2b.).
 
 # Open-source "Devins"
 
+## [Alook](https://github.com/alookai/alook)
+Open-source multiplayer workspace for teams and local coding agents
+
+<details>
+
+### Category
+Multi-agent collaboration, coding
+
+### Description
+- Apache-2.0 desktop, web, and mobile workspace ($0 per human seat) that connects local Claude Code, Codex, and OpenCode coding agents into shared team chat rooms via `@alook/daemon`.
+- Supports explicit `@mention` routing, multi-agent handoffs, and isolated local workspace execution while keeping source code on each developer's machine.
+
+### Links
+- [GitHub](https://github.com/alookai/alook)
+- [Website](https://alook.ai/multiplayer-ai)
+
+</details>
+
 ## [Anterion](https://github.com/MiscellaneousStuff/anterion)
 Open-source software engineer
 
